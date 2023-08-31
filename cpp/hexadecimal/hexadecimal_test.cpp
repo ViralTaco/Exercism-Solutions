@@ -13,7 +13,7 @@ static void test(
   CharT const(& func)[kLen], CharT const(& condstr)[kCon], const bool cond
 ) {
   std::printf("%-35s", func);
-  if (cond) std::puts("✅ Success!");
+  if (cond) std::puts("Success!");
   else      std::printf("Failed.\n\t\t'%s'\n", condstr);
 }
 // My implementation doesn't have <source_location> yet. So we use __func__
@@ -62,9 +62,12 @@ static void test_yellow() {
 static void test_0_to_0xffffff() {
   // This is ugly but I didn't want to think too much. (It's 2350hrs)
   auto arr = std::array<char, 8>{};
-  for (auto i = 0x000000u; i < 0xffffff; ++i) {
-    assert(0 <= std::snprintf(arr.data(), 8, "%x", i));
-    assert(i == hexadecimal::convert(std::string_view(arr.data(), 6)));
+  for (auto i = 0x000000ull; i != 0xffffffull; ++i) {
+    assert(0 <= std::snprintf(arr.data(), 8, "%llx", i));
+
+    const auto kNum = std::string_view(arr.data(), 6);
+    assert(i == hexadecimal::convert(kNum)
+        or !std::printf("\n\'%llx == %s\'\n", i, kNum.data()));
   }
   REQUIRE(0xFFFFFF == hexadecimal::convert("ffffff"));
 }

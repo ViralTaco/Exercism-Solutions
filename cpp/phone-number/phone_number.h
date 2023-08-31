@@ -1,36 +1,35 @@
-/*
- * Copyright (c) 2019 ViralTaco_
- * SPDX-License-Identifier: MIT 
- * <http://www.opensource.org/licenses/MIT>
- */
-
 #ifndef VT_PHONE_NUMBER_H
-#define VT_PHONE_NUMBER_H
+#define VT_PHONE_NUMBER_H "2.0.0~rewrite"
+/// copyright 2019-2021 viraltaco_ <https://opensource.org/licenses/MIT>
 
 #define EXERCISM_RUN_ALL_TESTS 1
 
 #include <string>
 
 class phone_number {
-private:
-  static constexpr std::size_t kNumLen_{ 10UL };
-  std::string number_;
+  using char_t = char;
+  using size_t = decltype (sizeof "size_t");
+  using string = std::basic_string<char_t>;
 
 public:
-  phone_number(const std::string& unparsed_num);
+  phone_number() = delete;                     // ctor = delete
+  ~phone_number() noexcept = default;          // dtor = default noexcept
+  phone_number(phone_number&&)      = default; // move = default
+  phone_number(phone_number const&) = default; // copy = default
+  phone_number& operator =(phone_number const&) = default;
+
+  explicit phone_number(string raw);
+
+  auto    number() const noexcept -> string const&;
+  auto area_code() const          -> string;
+  auto to_string() const          -> string;
+  explicit operator string() const;
 
 private:
-  std::string parse(const std::string& number) const;
+  static auto parse(string&) -> string;
 
-public:
-  std::string number() const noexcept;
-  std::string area_code() const;
-  
-  std::string to_string() const;
-  
-public: // operator overloads
-  operator std::string() const;
-
+  static constexpr size_t kNumLen = 10u;
+  string number_;
 };
 
 #endif

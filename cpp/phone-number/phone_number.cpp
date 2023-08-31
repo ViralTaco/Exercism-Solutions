@@ -1,39 +1,39 @@
-/*
- * Copyright (c) 2019 ViralTaco_
- * SPDX-License-Identifier: MIT 
- * <http://www.opensource.org/licenses/MIT>
- */
+/// copyright 2019-2021 viraltaco_ <https://opensource.org/licenses/MIT>
 
 #include "phone_number.h"
 
 #include <algorithm>
+#include <numeric>
+#include <vector>
+#include <format>
 #include <stdexcept>
 #include <sstream>
 #include <cctype>
 
-std::string phone_number::parse(const std::string& number) const
-{
-  std::string parsed_number{};
-  for (const auto c: number) {
-    if (c >= '0' and c <= '9')
-      parsed_number += c;
-  } 
-  return parsed_number;
+auto phone_number::parse(string& raw) -> string {
+  static constexpr auto not_digit = [] (auto c) noexcept -> bool {
+    switch (c) { // https://godbolt.org/z/Wvv4ezbE9
+    case '0': case '1': case '2': case '3': case '4':
+    case '5': case '6': case '7': case '8': case '9':
+      return false;
+    default:
+      return true;
+    }
+  };
+
+  raw.erase(std::remove_if(raw.begin(), raw.end(), not_digit), raw.end());
+  return raw;
 }
 
-phone_number::phone_number(const std::string& unparsed_num)
-{
-  std::string num{ phone_number::parse(unparsed_num) };
+phone_number::phone_number(string raw) noexcept (false)
+  : number_{ phone_number::parse(raw) } {
   
-  const std::size_t num_len{ num.length() };
+  const auto len = number_.length();
+  const auto off = static_cast<size_t> (len == kNumLen + 1);
   
-  const std::size_t first{
-    static_cast<std::size_t>(num_len == kNumLen_ + 1)
-  };
-  
-  if (((num_len == kNumLen_) or (first == 1 and num[0] == '1'))
-  and num[first + 3] >= '2' and num[first] >= '2') {
-    this->number_ = std::string(num.begin() + first, num.end());
+  if ((not off or raw[0] == '1')
+      and raw[off + 3] >= '2' and raw[off] >= '2') {
+    this->number_ = std::string(num.begin() + off, num.end());
   } else {
     throw std::domain_error("Invalid number");
   }

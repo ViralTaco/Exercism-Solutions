@@ -1,26 +1,32 @@
 #ifndef VT_HEXADECIMAL_H
-#define VT_HEXADECIMAL_H "3.1.0"
-/// copyright 2019-2021 viraltaco_ <https://opensource.org/licenses/MIT>
-#include <tuple>
+#define VT_HEXADECIMAL_H "4.0.2"
+/// copyright 2019-2022 viraltaco_ <https://opensource.org/licenses/MIT>
+
 #include <string_view>
+#include <array>
 
 namespace hexadecimal {
-constexpr auto convert(const std::string_view hex) noexcept {
-  constexpr auto decimal = [] (auto c) -> std::tuple<bool, long> {
-    if ('0' <= c and c <= '9') return { true, c - '0' };
-    if ('a' <= c and c <= 'f') return { true, c - 'a' + 10 };
-    if ('A' <= c and c <= 'F') return { true, c - 'A' + 10 };
-    return { false, c == '\0' };
-  };
+ constexpr auto convert(const std::string_view hex) noexcept {
+   enum: char { invalid = '\xFF' };
 
-  auto sum = 0L;
-  for (const auto c: hex) {
-    if (const auto[isnumber, value] = decimal(c); isnumber)
-      [[likely]] sum = (sum << 4) | value;
-    else
-      return value ? sum : 0L;
-  }
-  return sum;
-}
+   constexpr auto map = [] {
+     auto self = std::array<char, 256>{};
+     for (auto& c: self) c = invalid; // Since C++20: self.fill(invalid);
+     for (auto c = '0'; c <= '9'; ++c) self[c] = c - '0';
+     for (auto c = 'a'; c <= 'f'; ++c) self[c] = c - 'a' + 0xA;
+     for (auto c = 'A'; c <= 'F'; ++c) self[c] = c - 'A' + 0xA;
+     return self;
+   }();
+ 
+   auto sum = 0u;
+   for (unsigned char c: hex) {
+     if (auto x = map[c]; x != invalid) {
+       sum = sum << 4 | x;
+     } else if (c != '\0') {
+       return 0u;
+     }
+   }
+   return sum;
+ }
 } // namespace hexadecimal
 #endif // VT_HEXADECIMAL_H
