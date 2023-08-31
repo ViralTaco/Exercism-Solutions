@@ -1,0 +1,913 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		49A9D5A77E634DC79B896C0C /* ALL_BUILD */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = D4508E65A8FE404FBA7C22D6 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
+			buildPhases = (
+				3656CFD8CAFAA401AAD5AED1 /* Generate CMakeFiles/ALL_BUILD */,
+			);
+			dependencies = (
+				8D61C5AD54464A3EA1D98CD7 /* PBXTargetDependency */,
+				E305A675508D43D5BC61E73B /* PBXTargetDependency */,
+				6875B53C146F482CA8910C6F /* PBXTargetDependency */,
+			);
+			name = ALL_BUILD;
+			productName = ALL_BUILD;
+		};
+		54108AB925AF4D6E8AF80D2D /* test_hexadecimal */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = EFC61964374B49F3A51736A9 /* Build configuration list for PBXAggregateTarget "test_hexadecimal" */;
+			buildPhases = (
+				38A8F80B3C6903D6C9FB8EEB /* Generate CMakeFiles/test_hexadecimal */,
+			);
+			dependencies = (
+				D1EA2E0EACC84BF6B872FC8F /* PBXTargetDependency */,
+				917589C3B2A542EDB0F631E5 /* PBXTargetDependency */,
+			);
+			name = test_hexadecimal;
+			productName = test_hexadecimal;
+		};
+		E696922064FA4AF3B3BC8211 /* ZERO_CHECK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 14E9A530238D4577BA624687 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
+			buildPhases = (
+				0D696425A59BC7C5FE1C043D /* Generate CMakeFiles/ZERO_CHECK */,
+			);
+			dependencies = (
+			);
+			name = ZERO_CHECK;
+			productName = ZERO_CHECK;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		54273AC861FD43909A9CC9D8 /* /Users/viraltaco/Exercism/cpp/hexadecimal/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = F725149309894BD6A1AC74BD /* /Users/viraltaco/Exercism/cpp/hexadecimal/CMakeLists.txt */; };
+		71F7F67119D74FF8804F8F69 /* /Users/viraltaco/Exercism/cpp/hexadecimal/hexadecimal_test.cpp */ = {isa = PBXBuildFile; fileRef = 221766210C11410AA83A776D /* /Users/viraltaco/Exercism/cpp/hexadecimal/hexadecimal_test.cpp */; };
+		D8DFE331D56347A7A05DBCC2 /* /Users/viraltaco/Exercism/cpp/hexadecimal/hexadecimal.hpp */ = {isa = PBXBuildFile; fileRef = 0A53E3A3648446E3AA7458D8 /* /Users/viraltaco/Exercism/cpp/hexadecimal/hexadecimal.hpp */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXBuildStyle section */
+		17E9FC0EFB8941D3887BF827 /* Debug */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+		8CD971BA8F104867A26FE987 /* RelWithDebInfo */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = RelWithDebInfo;
+		};
+		B06DF60FBA7B459E9DF9FA19 /* MinSizeRel */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = MinSizeRel;
+		};
+		D9C517F12FFA4D35AFECD7CC /* Release */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Release;
+		};
+/* End PBXBuildStyle section */
+
+/* Begin PBXContainerItemProxy section */
+		04F2347518B34D1CB455B1C5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B067DA45764498499C32AFD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E696922064FA4AF3B3BC8211;
+			remoteInfo = ZERO_CHECK;
+		};
+		176445A548AC40949DED5CBC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B067DA45764498499C32AFD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 54108AB925AF4D6E8AF80D2D;
+			remoteInfo = test_hexadecimal;
+		};
+		19D9A50471634AE38A4309FC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B067DA45764498499C32AFD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4592AFEC21D4473892B011D9;
+			remoteInfo = hexadecimal;
+		};
+		1D0CD0D6826A4017808BEF2F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B067DA45764498499C32AFD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E696922064FA4AF3B3BC8211;
+			remoteInfo = ZERO_CHECK;
+		};
+		A5C204A76B69465399354018 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B067DA45764498499C32AFD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4592AFEC21D4473892B011D9;
+			remoteInfo = hexadecimal;
+		};
+		B7420536174242D4905F1F71 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B067DA45764498499C32AFD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E696922064FA4AF3B3BC8211;
+			remoteInfo = ZERO_CHECK;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0A53E3A3648446E3AA7458D8 /* /Users/viraltaco/Exercism/cpp/hexadecimal/hexadecimal.hpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.h; fileEncoding = 4; name = hexadecimal.hpp; path = hexadecimal.hpp; sourceTree = SOURCE_ROOT; };
+		10CD9FDD0F2540E1A4C9B3A0 /* /Users/viraltaco/Exercism/cpp/hexadecimal/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		221766210C11410AA83A776D /* /Users/viraltaco/Exercism/cpp/hexadecimal/hexadecimal_test.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = hexadecimal_test.cpp; path = hexadecimal_test.cpp; sourceTree = SOURCE_ROOT; };
+		84128FD8FF0F4F2683F67077 /* hexadecimal */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = hexadecimal; sourceTree = BUILT_PRODUCTS_DIR; };
+		852690F00DBB472EBECEDCC8 /* /Users/viraltaco/Exercism/cpp/hexadecimal/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		F725149309894BD6A1AC74BD /* /Users/viraltaco/Exercism/cpp/hexadecimal/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6F22157D677642139AEFED4F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		11022D1DE4A240DCBC1E914F /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		17C9047140C4491D8DB815A8 /* ALL_BUILD */ = {
+			isa = PBXGroup;
+			children = (
+				A17C4B5D27B64628A1C6FC01 /* CMake Rules */,
+				852690F00DBB472EBECEDCC8 /* /Users/viraltaco/Exercism/cpp/hexadecimal/CMakeLists.txt */,
+			);
+			name = ALL_BUILD;
+			sourceTree = "<group>";
+		};
+		23BD6801CC644E7FA63CD6B4 /* test_hexadecimal */ = {
+			isa = PBXGroup;
+			children = (
+				11022D1DE4A240DCBC1E914F /* CMake Rules */,
+				10CD9FDD0F2540E1A4C9B3A0 /* /Users/viraltaco/Exercism/cpp/hexadecimal/CMakeLists.txt */,
+			);
+			name = test_hexadecimal;
+			sourceTree = "<group>";
+		};
+		62498C4F273147789AB85EC6 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				221766210C11410AA83A776D /* /Users/viraltaco/Exercism/cpp/hexadecimal/hexadecimal_test.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		62E38D3E13054262920F67B7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6ED9AAC52E5844CF9A44BE8E /* hexadecimal */ = {
+			isa = PBXGroup;
+			children = (
+				E5BE181CADEE44B1BF6BC14C /* Header Files */,
+				62498C4F273147789AB85EC6 /* Source Files */,
+				F725149309894BD6A1AC74BD /* /Users/viraltaco/Exercism/cpp/hexadecimal/CMakeLists.txt */,
+			);
+			name = hexadecimal;
+			sourceTree = "<group>";
+		};
+		7B750AC830344A129DFA8DB1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				84128FD8FF0F4F2683F67077 /* hexadecimal */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A17C4B5D27B64628A1C6FC01 /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		D1357D98E5894207B8128B73 = {
+			isa = PBXGroup;
+			children = (
+				6ED9AAC52E5844CF9A44BE8E /* hexadecimal */,
+				23BD6801CC644E7FA63CD6B4 /* test_hexadecimal */,
+				17C9047140C4491D8DB815A8 /* ALL_BUILD */,
+				7B750AC830344A129DFA8DB1 /* Products */,
+				62E38D3E13054262920F67B7 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		E5BE181CADEE44B1BF6BC14C /* Header Files */ = {
+			isa = PBXGroup;
+			children = (
+				0A53E3A3648446E3AA7458D8 /* /Users/viraltaco/Exercism/cpp/hexadecimal/hexadecimal.hpp */,
+			);
+			name = "Header Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4592AFEC21D4473892B011D9 /* hexadecimal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9AAF87EB2F414F73B949F85F /* Build configuration list for PBXNativeTarget "hexadecimal" */;
+			buildPhases = (
+				5A72FCF114634CCE868A3774 /* Sources */,
+				6F22157D677642139AEFED4F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DCAC8BCA0D2C4FD9B6FB36C6 /* PBXTargetDependency */,
+			);
+			name = hexadecimal;
+			productName = hexadecimal;
+			productReference = 84128FD8FF0F4F2683F67077 /* hexadecimal */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2B067DA45764498499C32AFD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1340;
+			};
+			buildConfigurationList = 650E57619D1540A1AD0A1521 /* Build configuration list for PBXProject "hexadecimal" */;
+			buildSettings = {
+			};
+			buildStyles = (
+				17E9FC0EFB8941D3887BF827 /* Debug */,
+				D9C517F12FFA4D35AFECD7CC /* Release */,
+				B06DF60FBA7B459E9DF9FA19 /* MinSizeRel */,
+				8CD971BA8F104867A26FE987 /* RelWithDebInfo */,
+			);
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 0;
+			mainGroup = D1357D98E5894207B8128B73;
+			projectDirPath = ../;
+			projectRoot = "";
+			targets = (
+				49A9D5A77E634DC79B896C0C /* ALL_BUILD */,
+				E696922064FA4AF3B3BC8211 /* ZERO_CHECK */,
+				4592AFEC21D4473892B011D9 /* hexadecimal */,
+				54108AB925AF4D6E8AF80D2D /* test_hexadecimal */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0D696425A59BC7C5FE1C043D /* Generate CMakeFiles/ZERO_CHECK */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ZERO_CHECK";
+			outputPaths = (
+/Users/viraltaco/Exercism/cpp/hexadecimal/build/CMakeFiles/ZERO_CHECK			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/viraltaco/Exercism/cpp/hexadecimal/build
+  make -f /Users/viraltaco/Exercism/cpp/hexadecimal/build/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"Release\"; then :
+  cd /Users/viraltaco/Exercism/cpp/hexadecimal/build
+  make -f /Users/viraltaco/Exercism/cpp/hexadecimal/build/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"MinSizeRel\"; then :
+  cd /Users/viraltaco/Exercism/cpp/hexadecimal/build
+  make -f /Users/viraltaco/Exercism/cpp/hexadecimal/build/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"RelWithDebInfo\"; then :
+  cd /Users/viraltaco/Exercism/cpp/hexadecimal/build
+  make -f /Users/viraltaco/Exercism/cpp/hexadecimal/build/CMakeScripts/ReRunCMake.make
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		3656CFD8CAFAA401AAD5AED1 /* Generate CMakeFiles/ALL_BUILD */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ALL_BUILD";
+			outputPaths = (
+/Users/viraltaco/Exercism/cpp/hexadecimal/build/CMakeFiles/ALL_BUILD			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/viraltaco/Exercism/cpp/hexadecimal/build
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"Release\"; then :
+  cd /Users/viraltaco/Exercism/cpp/hexadecimal/build
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"MinSizeRel\"; then :
+  cd /Users/viraltaco/Exercism/cpp/hexadecimal/build
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"RelWithDebInfo\"; then :
+  cd /Users/viraltaco/Exercism/cpp/hexadecimal/build
+  echo Build\\ all\\ projects
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		38A8F80B3C6903D6C9FB8EEB /* Generate CMakeFiles/test_hexadecimal */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+/Users/viraltaco/Exercism/cpp/hexadecimal/build/Debug/hexadecimal,/Users/viraltaco/Exercism/cpp/hexadecimal/build/MinSizeRel/hexadecimal,/Users/viraltaco/Exercism/cpp/hexadecimal/build/RelWithDebInfo/hexadecimal,/Users/viraltaco/Exercism/cpp/hexadecimal/build/Release/hexadecimal			);
+			name = "Generate CMakeFiles/test_hexadecimal";
+			outputPaths = (
+/Users/viraltaco/Exercism/cpp/hexadecimal/build/CMakeFiles/test_hexadecimal			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/viraltaco/Exercism/cpp/hexadecimal/build
+  /Users/viraltaco/Exercism/cpp/hexadecimal/build/Debug/hexadecimal
+fi
+if test \"$CONFIGURATION\" = \"Release\"; then :
+  cd /Users/viraltaco/Exercism/cpp/hexadecimal/build
+  /Users/viraltaco/Exercism/cpp/hexadecimal/build/Release/hexadecimal
+fi
+if test \"$CONFIGURATION\" = \"MinSizeRel\"; then :
+  cd /Users/viraltaco/Exercism/cpp/hexadecimal/build
+  /Users/viraltaco/Exercism/cpp/hexadecimal/build/MinSizeRel/hexadecimal
+fi
+if test \"$CONFIGURATION\" = \"RelWithDebInfo\"; then :
+  cd /Users/viraltaco/Exercism/cpp/hexadecimal/build
+  /Users/viraltaco/Exercism/cpp/hexadecimal/build/RelWithDebInfo/hexadecimal
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		3C0110FC8322DE7E50886E21 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		4BE1C3172A432631698DACE5 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		9B50530E35CC49C82C2FACCF = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5A72FCF114634CCE868A3774 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71F7F67119D74FF8804F8F69 /* /Users/viraltaco/Exercism/cpp/hexadecimal/hexadecimal_test.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6875B53C146F482CA8910C6F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 54108AB925AF4D6E8AF80D2D /* test_hexadecimal */;
+			targetProxy = 176445A548AC40949DED5CBC /* PBXContainerItemProxy */;
+		};
+		8D61C5AD54464A3EA1D98CD7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E696922064FA4AF3B3BC8211 /* ZERO_CHECK */;
+			targetProxy = 04F2347518B34D1CB455B1C5 /* PBXContainerItemProxy */;
+		};
+		917589C3B2A542EDB0F631E5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4592AFEC21D4473892B011D9 /* hexadecimal */;
+			targetProxy = 19D9A50471634AE38A4309FC /* PBXContainerItemProxy */;
+		};
+		D1EA2E0EACC84BF6B872FC8F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E696922064FA4AF3B3BC8211 /* ZERO_CHECK */;
+			targetProxy = B7420536174242D4905F1F71 /* PBXContainerItemProxy */;
+		};
+		DCAC8BCA0D2C4FD9B6FB36C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E696922064FA4AF3B3BC8211 /* ZERO_CHECK */;
+			targetProxy = 1D0CD0D6826A4017808BEF2F /* PBXContainerItemProxy */;
+		};
+		E305A675508D43D5BC61E73B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4592AFEC21D4473892B011D9 /* hexadecimal */;
+			targetProxy = A5C204A76B69465399354018 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		063717D0A02943E4AA08A30B /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = test_hexadecimal;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		1C9729C7F795495282745DA6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		1EB95CA642AB4843A251173F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = test_hexadecimal;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		2785BA06D49C4DBABE4BBAE7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_CPLUSPLUSFLAGS = "   -Weverything -Wno-c++98-compat-pedantic -Wno-c++20-compat '-std=c++20' ";
+				OTHER_LDFLAGS = ("-L/usr/local/opt/llvm/lib -Wl,-rpath,/usr/local/opt/llvm/lib -Wl,-search_paths_first -Wl,-headerpad_max_install_names","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = hexadecimal;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		4B62A90F68BB4F7284CC7EF6 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		63CB60882F75463D9167B195 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		7F75173525444910BF46A75B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		86A2D27DEE594C32AFD7A819 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(NATIVE_ARCH_ACTUAL)";
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX12.3.sdk;
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build/build;
+			};
+			name = RelWithDebInfo;
+		};
+		971FA38DF65749D89C064F06 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(NATIVE_ARCH_ACTUAL)";
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX12.3.sdk;
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build/build;
+			};
+			name = MinSizeRel;
+		};
+		A547A10FB7F24534BDD35D7A /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		A55B212BC78148AF816BDB3F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		B0BDA5CB20F345E2941D27FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_CPLUSPLUSFLAGS = "    -DNDEBUG -Weverything -Wno-c++98-compat-pedantic -Wno-c++20-compat '-std=c++20' ";
+				OTHER_LDFLAGS = ("-L/usr/local/opt/llvm/lib -Wl,-rpath,/usr/local/opt/llvm/lib -Wl,-search_paths_first -Wl,-headerpad_max_install_names","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = hexadecimal;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		B9B044D42AD743EBA7C23A7E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(NATIVE_ARCH_ACTUAL)";
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX12.3.sdk;
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build/build;
+			};
+			name = Debug;
+		};
+		C6B5A0A4CEA948B784BE3C83 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = test_hexadecimal;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		D2F930C5D7D749D2B493B6E2 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = test_hexadecimal;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		E4388872320D452FB8314291 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		EBDDA68CBCB949A8A03BB6F0 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_CPLUSPLUSFLAGS = "    -DNDEBUG -Weverything -Wno-c++98-compat-pedantic -Wno-c++20-compat '-std=c++20' ";
+				OTHER_LDFLAGS = ("-L/usr/local/opt/llvm/lib -Wl,-rpath,/usr/local/opt/llvm/lib -Wl,-search_paths_first -Wl,-headerpad_max_install_names","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = hexadecimal;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		EDEE4A2C8761465797511DE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(NATIVE_ARCH_ACTUAL)";
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX12.3.sdk;
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build/build;
+			};
+			name = Release;
+		};
+		F06758E0FE0547049026F6DE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		FF483BBE879F465599E48E03 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_CPLUSPLUSFLAGS = "       -DNDEBUG -Weverything -Wno-c++98-compat-pedantic -Wno-c++20-compat '-std=c++20' ";
+				OTHER_LDFLAGS = ("-L/usr/local/opt/llvm/lib -Wl,-rpath,/usr/local/opt/llvm/lib -Wl,-search_paths_first -Wl,-headerpad_max_install_names","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = hexadecimal;
+				SECTORDER_FLAGS = "";
+				SYMROOT = /Users/viraltaco/Exercism/cpp/hexadecimal/build;
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		14E9A530238D4577BA624687 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C9729C7F795495282745DA6 /* Debug */,
+				A55B212BC78148AF816BDB3F /* Release */,
+				E4388872320D452FB8314291 /* MinSizeRel */,
+				4B62A90F68BB4F7284CC7EF6 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		650E57619D1540A1AD0A1521 /* Build configuration list for PBXProject "hexadecimal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9B044D42AD743EBA7C23A7E /* Debug */,
+				EDEE4A2C8761465797511DE9 /* Release */,
+				971FA38DF65749D89C064F06 /* MinSizeRel */,
+				86A2D27DEE594C32AFD7A819 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9AAF87EB2F414F73B949F85F /* Build configuration list for PBXNativeTarget "hexadecimal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2785BA06D49C4DBABE4BBAE7 /* Debug */,
+				B0BDA5CB20F345E2941D27FC /* Release */,
+				EBDDA68CBCB949A8A03BB6F0 /* MinSizeRel */,
+				FF483BBE879F465599E48E03 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D4508E65A8FE404FBA7C22D6 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F06758E0FE0547049026F6DE /* Debug */,
+				7F75173525444910BF46A75B /* Release */,
+				63CB60882F75463D9167B195 /* MinSizeRel */,
+				A547A10FB7F24534BDD35D7A /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EFC61964374B49F3A51736A9 /* Build configuration list for PBXAggregateTarget "test_hexadecimal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C6B5A0A4CEA948B784BE3C83 /* Debug */,
+				1EB95CA642AB4843A251173F /* Release */,
+				D2F930C5D7D749D2B493B6E2 /* MinSizeRel */,
+				063717D0A02943E4AA08A30B /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2B067DA45764498499C32AFD /* Project object */;
+}
