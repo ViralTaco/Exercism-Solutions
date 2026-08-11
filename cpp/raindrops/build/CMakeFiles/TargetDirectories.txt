@@ -1,4 +1,0 @@
-/Users/viraltaco/Exercism/cpp/raindrops/build/CMakeFiles/test_raindrops.dir
-/Users/viraltaco/Exercism/cpp/raindrops/build/CMakeFiles/raindrops.dir
-/Users/viraltaco/Exercism/cpp/raindrops/build/CMakeFiles/ALL_BUILD.dir
-/Users/viraltaco/Exercism/cpp/raindrops/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,4 +1,0 @@
-/Users/viraltaco/Exercism/cpp/hexadecimal/build/CMakeFiles/hexadecimal.dir
-/Users/viraltaco/Exercism/cpp/hexadecimal/build/CMakeFiles/test_hexadecimal.dir
-/Users/viraltaco/Exercism/cpp/hexadecimal/build/CMakeFiles/ALL_BUILD.dir
-/Users/viraltaco/Exercism/cpp/hexadecimal/build/CMakeFiles/ZERO_CHECK.dir

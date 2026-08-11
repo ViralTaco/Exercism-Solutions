@@ -1,1 +1,4 @@
-/c/rna-transcription/src/internal/
+.idea
+.DS_Store
+users/
+*phpunit.*
